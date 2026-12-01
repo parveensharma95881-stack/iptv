@@ -9,6 +9,7 @@
   - Buenos Aires <code>https://iptv-org.github.io/iptv/subdivisions/ar-b.m3u</code>
     - La Plata <code>https://iptv-org.github.io/iptv/cities/arlpg.m3u</code>
     - Mar del Plata <code>https://iptv-org.github.io/iptv/cities/armdq.m3u</code>
+    - Pinamar <code>https://iptv-org.github.io/iptv/cities/arqpq.m3u</code>
     - San Miguel <code>https://iptv-org.github.io/iptv/cities/arsmg.m3u</code>
     - San Pedro <code>https://iptv-org.github.io/iptv/cities/arsnp.m3u</code>
     - Santa Teresita <code>https://iptv-org.github.io/iptv/cities/arsst.m3u</code>
