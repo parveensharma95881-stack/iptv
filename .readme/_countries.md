@@ -226,6 +226,7 @@
   - Orellana <code>https://iptv-org.github.io/iptv/subdivisions/ec-d.m3u</code>
 - 🇪🇬 Egypt <code>https://iptv-org.github.io/iptv/countries/eg.m3u</code>
 - 🇸🇻 El Salvador <code>https://iptv-org.github.io/iptv/countries/sv.m3u</code>
+  - Santa Ana <code>https://iptv-org.github.io/iptv/subdivisions/sv-sa.m3u</code>
 - 🇬🇶 Equatorial Guinea <code>https://iptv-org.github.io/iptv/countries/gq.m3u</code>
 - 🇪🇷 Eritrea <code>https://iptv-org.github.io/iptv/countries/er.m3u</code>
 - 🇪🇪 Estonia <code>https://iptv-org.github.io/iptv/countries/ee.m3u</code>
@@ -405,6 +406,7 @@
 - 🇱🇺 Luxembourg <code>https://iptv-org.github.io/iptv/countries/lu.m3u</code>
 - 🇲🇴 Macao <code>https://iptv-org.github.io/iptv/countries/mo.m3u</code>
 - 🇲🇬 Madagascar <code>https://iptv-org.github.io/iptv/countries/mg.m3u</code>
+- 🇲🇼 Malawi <code>https://iptv-org.github.io/iptv/countries/mw.m3u</code>
 - 🇲🇾 Malaysia <code>https://iptv-org.github.io/iptv/countries/my.m3u</code>
 - 🇲🇻 Maldives <code>https://iptv-org.github.io/iptv/countries/mv.m3u</code>
 - 🇲🇱 Mali <code>https://iptv-org.github.io/iptv/countries/ml.m3u</code>
