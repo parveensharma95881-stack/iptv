@@ -582,3 +582,21 @@ http://s7.merlive.am/NTVMir/index.m3u8
 http://s7.merlive.am/ntvpravo/index.m3u8
 #EXTINF:-1 tvg-id="NTVSeries.ru@SD",NTV Series (576p)
 http://s7.merlive.am/NTVSerial/index.m3u8
+#EXTINF:-1 tvg-id="RT.ru@HD",RT HD (1080p)
+http://186.33.57.100:8000/play/a2sl/index.m3u8
+#EXTINF:-1 tvg-id="Okhotairybalka.ru@SD",Okhota i rybalka (576p)
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-id="RUTV.ru@SD",RU.TV (576p)
+http://185.121.1.163:8083/RuTV/index.m3u8
+#EXTINF:-1 tvg-id="FONMusic.ru@SD",FON Music (576p)
+http://185.121.1.163:8083/THTMusic/index.m3u8
+#EXTINF:-1 tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 russkoe (576p)
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:-1 tvg-id="Bollywood.ru@HD",Bollywood HD (1080p)
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru@SD",TV Centr (576p)
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8

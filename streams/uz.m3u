@@ -59,3 +59,5 @@ https://stream8.cinerama.uz/1459/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1458/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AndijonMTRK.uz@SD",Andijon MTRK (576i)
 https://stream8.cinerama.uz/1457/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Navo.uz@SD",Navo (576p)
+http://185.121.1.163:8083/Navo/index.m3u8

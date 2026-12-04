@@ -152,3 +152,9 @@ http://200.59.191.177:8000/play/a0lh/index.m3u8
 http://200.59.191.177:8000/play/a0li/index.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD",Televen (480p)
 http://200.59.191.177:8000/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="IVC.ve@Panregional",IVC Panregional (1080p)
+http://186.33.57.100:8000/play/a25t/index.m3u8
+#EXTINF:-1 tvg-id="Televen.ve@SD",Televen (1080p)
+http://186.33.57.100:8000/play/a2pz/index.m3u8
+#EXTINF:-1 tvg-id="VePlus.ve@Panregional",Ve Plus Panregional (720p)
+https://cdnbarinas.tvzamora.com/veplus/index.m3u8
