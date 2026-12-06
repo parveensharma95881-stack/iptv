@@ -187,3 +187,7 @@ https://xyktmobile00.s.gy/PPV909_AMERICA_PERU
 http://170.244.209.30:8000/play/a1ib/index.m3u8
 #EXTINF:-1 tvg-id="BicolorPlus.pe@SD",Bicolor+ (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="L1.pe@SD",L1 (1080p)
+http://186.33.57.100:8000/play/a2hh/index.m3u8
+#EXTINF:-1 tvg-id="L1Max.pe@SD",L1 Max (1080p)
+http://186.33.57.100:8000/play/a2lc/index.m3u8
