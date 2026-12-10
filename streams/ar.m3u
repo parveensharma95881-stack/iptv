@@ -320,3 +320,5 @@ https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
 https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional",Film & Arts (1080p)
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
+#EXTINF:-1 tvg-id="Primired.ar@HD",Primired (1080p)
+https://cdn.kift.live/webtv/Primired/index.m3u8

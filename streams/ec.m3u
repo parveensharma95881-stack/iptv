@@ -193,3 +193,7 @@ http://186.33.57.100:8000/play/a2bd/index.m3u8
 http://186.33.57.100:8000/play/a2bn/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec@SD",TVC (1080p)
 http://186.33.57.100:8000/play/a19k/index.m3u8
+#EXTINF:-1 tvg-id="PuntoRojoRadio.ec@SD",Punto Rojo Radio (1080p)
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
+#EXTINF:-1 tvg-id="MelRadioTV.ec@SD",Mel Radio TV (720p)
+https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8
