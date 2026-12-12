@@ -173,13 +173,20 @@
     - Curicó <code>https://iptv-org.github.io/iptv/cities/clcur.m3u</code>
 - 🇨🇳 China <code>https://iptv-org.github.io/iptv/countries/cn.m3u</code>
 - 🇨🇴 Colombia <code>https://iptv-org.github.io/iptv/countries/co.m3u</code>
+  - Antioquia <code>https://iptv-org.github.io/iptv/subdivisions/co-ant.m3u</code>
+    - Medellín <code>https://iptv-org.github.io/iptv/cities/comde.m3u</code>
   - Caldas <code>https://iptv-org.github.io/iptv/subdivisions/co-cal.m3u</code>
     - Manizales <code>https://iptv-org.github.io/iptv/cities/comzl.m3u</code>
   - Cauca <code>https://iptv-org.github.io/iptv/subdivisions/co-cau.m3u</code>
   - Choco <code>https://iptv-org.github.io/iptv/subdivisions/co-cho.m3u</code>
+  - Cundinamarca <code>https://iptv-org.github.io/iptv/subdivisions/co-cun.m3u</code>
+    - Bogotá <code>https://iptv-org.github.io/iptv/cities/cobog.m3u</code>
   - Huila <code>https://iptv-org.github.io/iptv/subdivisions/co-hui.m3u</code>
     - Neiva <code>https://iptv-org.github.io/iptv/cities/conva.m3u</code>
   - Narino <code>https://iptv-org.github.io/iptv/subdivisions/co-nar.m3u</code>
+  - Putumayo <code>https://iptv-org.github.io/iptv/subdivisions/co-put.m3u</code>
+  - Risaralda <code>https://iptv-org.github.io/iptv/subdivisions/co-ris.m3u</code>
+    - Pereira <code>https://iptv-org.github.io/iptv/cities/copei.m3u</code>
   - San Andres <code>https://iptv-org.github.io/iptv/subdivisions/co-sap.m3u</code>
     - San Andrés <code>https://iptv-org.github.io/iptv/cities/cosac.m3u</code>
   - Tolima <code>https://iptv-org.github.io/iptv/subdivisions/co-tol.m3u</code>
@@ -221,9 +228,37 @@
 - 🇪🇨 Ecuador <code>https://iptv-org.github.io/iptv/countries/ec.m3u</code>
   - Azuay <code>https://iptv-org.github.io/iptv/subdivisions/ec-a.m3u</code>
     - Cuenca <code>https://iptv-org.github.io/iptv/cities/eccue.m3u</code>
+  - Canar <code>https://iptv-org.github.io/iptv/subdivisions/ec-f.m3u</code>
+    - La Troncal <code>https://iptv-org.github.io/iptv/cities/ecltr.m3u</code>
+  - Carchi <code>https://iptv-org.github.io/iptv/subdivisions/ec-c.m3u</code>
+    - Tulcán <code>https://iptv-org.github.io/iptv/cities/ectua.m3u</code>
+  - Chimborazo <code>https://iptv-org.github.io/iptv/subdivisions/ec-h.m3u</code>
+    - Riobamba <code>https://iptv-org.github.io/iptv/cities/ecrba.m3u</code>
+  - Cotopaxi <code>https://iptv-org.github.io/iptv/subdivisions/ec-x.m3u</code>
+    - Latacunga <code>https://iptv-org.github.io/iptv/cities/eclat.m3u</code>
+  - El Oro <code>https://iptv-org.github.io/iptv/subdivisions/ec-o.m3u</code>
+    - Machala <code>https://iptv-org.github.io/iptv/cities/ecmch.m3u</code>
+  - Esmeraldas <code>https://iptv-org.github.io/iptv/subdivisions/ec-e.m3u</code>
+    - Esmeraldas <code>https://iptv-org.github.io/iptv/cities/ecesm.m3u</code>
+  - Guayas <code>https://iptv-org.github.io/iptv/subdivisions/ec-g.m3u</code>
+    - Durán <code>https://iptv-org.github.io/iptv/cities/ecdun.m3u</code>
   - Loja <code>https://iptv-org.github.io/iptv/subdivisions/ec-l.m3u</code>
     - Loja <code>https://iptv-org.github.io/iptv/cities/ecloh.m3u</code>
+  - Los Rios <code>https://iptv-org.github.io/iptv/subdivisions/ec-r.m3u</code>
+    - Quevedo <code>https://iptv-org.github.io/iptv/cities/ecqvd.m3u</code>
+  - Manabi <code>https://iptv-org.github.io/iptv/subdivisions/ec-m.m3u</code>
+    - Chone <code>https://iptv-org.github.io/iptv/cities/eceqc.m3u</code>
+    - Portoviejo <code>https://iptv-org.github.io/iptv/cities/ecpvo.m3u</code>
+  - Napo <code>https://iptv-org.github.io/iptv/subdivisions/ec-n.m3u</code>
+    - Tena <code>https://iptv-org.github.io/iptv/cities/ecten.m3u</code>
   - Orellana <code>https://iptv-org.github.io/iptv/subdivisions/ec-d.m3u</code>
+  - Pichincha <code>https://iptv-org.github.io/iptv/subdivisions/ec-p.m3u</code>
+    - Quito <code>https://iptv-org.github.io/iptv/cities/ecuio.m3u</code>
+    - Sangolquí <code>https://iptv-org.github.io/iptv/cities/ecsai.m3u</code>
+  - Santo Domingo de los Tsachilas <code>https://iptv-org.github.io/iptv/subdivisions/ec-sd.m3u</code>
+    - Santo Domingo <code>https://iptv-org.github.io/iptv/cities/ecsdo.m3u</code>
+  - Tungurahua <code>https://iptv-org.github.io/iptv/subdivisions/ec-t.m3u</code>
+    - Ambato <code>https://iptv-org.github.io/iptv/cities/ecatf.m3u</code>
 - 🇪🇬 Egypt <code>https://iptv-org.github.io/iptv/countries/eg.m3u</code>
 - 🇸🇻 El Salvador <code>https://iptv-org.github.io/iptv/countries/sv.m3u</code>
   - Santa Ana <code>https://iptv-org.github.io/iptv/subdivisions/sv-sa.m3u</code>
@@ -584,8 +619,7 @@
   - Ulsan-gwangyeoksi <code>https://iptv-org.github.io/iptv/subdivisions/kr-31.m3u</code>
     - Ulsan <code>https://iptv-org.github.io/iptv/cities/krusn.m3u</code>
 - 🇪🇸 Spain <code>https://iptv-org.github.io/iptv/countries/es.m3u</code>
-  - A Coruña <code>https://iptv-org.github.io/iptv/subdivisions/es-c.m3u</code>
-    - Santiago de Compostela <code>https://iptv-org.github.io/iptv/cities/esscq.m3u</code>
+  - Alicante <code>https://iptv-org.github.io/iptv/subdivisions/es-a.m3u</code>
   - Andalucía <code>https://iptv-org.github.io/iptv/subdivisions/es-an.m3u</code>
   - Aragón <code>https://iptv-org.github.io/iptv/subdivisions/es-ar.m3u</code>
   - Barcelona <code>https://iptv-org.github.io/iptv/subdivisions/es-b.m3u</code>
@@ -599,31 +633,35 @@
   - Cádiz <code>https://iptv-org.github.io/iptv/subdivisions/es-ca.m3u</code>
     - Algeciras <code>https://iptv-org.github.io/iptv/cities/esalg.m3u</code>
   - Canarias <code>https://iptv-org.github.io/iptv/subdivisions/es-cn.m3u</code>
+  - Castellón <code>https://iptv-org.github.io/iptv/subdivisions/es-cs.m3u</code>
   - Castilla-La Mancha <code>https://iptv-org.github.io/iptv/subdivisions/es-cm.m3u</code>
   - Catalunya <code>https://iptv-org.github.io/iptv/subdivisions/es-ct.m3u</code>
   - Córdoba <code>https://iptv-org.github.io/iptv/subdivisions/es-co.m3u</code>
     - Córdoba <code>https://iptv-org.github.io/iptv/cities/esodb.m3u</code>
+  - Extremadura <code>https://iptv-org.github.io/iptv/subdivisions/es-ex.m3u</code>
   - Galicia <code>https://iptv-org.github.io/iptv/subdivisions/es-ga.m3u</code>
+  - Gipuzkoa <code>https://iptv-org.github.io/iptv/subdivisions/es-ss.m3u</code>
   - Girona <code>https://iptv-org.github.io/iptv/subdivisions/es-gi.m3u</code>
     - Olot <code>https://iptv-org.github.io/iptv/cities/esooe.m3u</code>
     - Palafrugell <code>https://iptv-org.github.io/iptv/cities/espfl.m3u</code>
   - Granada <code>https://iptv-org.github.io/iptv/subdivisions/es-gr.m3u</code>
     - Granada <code>https://iptv-org.github.io/iptv/cities/esgrx.m3u</code>
+  - Guadalajara <code>https://iptv-org.github.io/iptv/subdivisions/es-gu.m3u</code>
   - Huelva <code>https://iptv-org.github.io/iptv/subdivisions/es-h.m3u</code>
     - Huelva <code>https://iptv-org.github.io/iptv/cities/eshuv.m3u</code>
-  - Huesca <code>https://iptv-org.github.io/iptv/subdivisions/es-hu.m3u</code>
-    - Barbastro <code>https://iptv-org.github.io/iptv/cities/esbrb.m3u</code>
   - Illes Balears <code>https://iptv-org.github.io/iptv/subdivisions/es-ib.m3u</code>
   - Jaén <code>https://iptv-org.github.io/iptv/subdivisions/es-j.m3u</code>
+    - Bailén <code>https://iptv-org.github.io/iptv/cities/esbai.m3u</code>
     - Jaén <code>https://iptv-org.github.io/iptv/cities/esjae.m3u</code>
-  - La Rioja <code>https://iptv-org.github.io/iptv/subdivisions/es-ri.m3u</code>
-    - Logroño <code>https://iptv-org.github.io/iptv/cities/eslgr.m3u</code>
+    - Úbeda <code>https://iptv-org.github.io/iptv/cities/esubd.m3u</code>
   - Lleida <code>https://iptv-org.github.io/iptv/subdivisions/es-l.m3u</code>
     - La Seu d'Urgell <code>https://iptv-org.github.io/iptv/cities/eslsl.m3u</code>
     - Lleida <code>https://iptv-org.github.io/iptv/cities/eslle.m3u</code>
   - Madrid <code>https://iptv-org.github.io/iptv/subdivisions/es-md.m3u</code>
   - Málaga <code>https://iptv-org.github.io/iptv/subdivisions/es-ma.m3u</code>
     - Fuengirola <code>https://iptv-org.github.io/iptv/cities/esfgl.m3u</code>
+    - Málaga <code>https://iptv-org.github.io/iptv/cities/esagp.m3u</code>
+    - Manilva <code>https://iptv-org.github.io/iptv/cities/esmqf.m3u</code>
     - Marbella <code>https://iptv-org.github.io/iptv/cities/esmqe.m3u</code>
   - Murcia <code>https://iptv-org.github.io/iptv/subdivisions/es-mc.m3u</code>
   - Murcia <code>https://iptv-org.github.io/iptv/subdivisions/es-mu.m3u</code>
@@ -636,11 +674,11 @@
     - Las Palmas <code>https://iptv-org.github.io/iptv/cities/eslpg.m3u</code>
   - Tarragona <code>https://iptv-org.github.io/iptv/subdivisions/es-t.m3u</code>
     - El Vendrell <code>https://iptv-org.github.io/iptv/cities/esdre.m3u</code>
-  - Toledo <code>https://iptv-org.github.io/iptv/subdivisions/es-to.m3u</code>
-    - Toledo <code>https://iptv-org.github.io/iptv/cities/estol.m3u</code>
+    - Reus <code>https://iptv-org.github.io/iptv/cities/esrus.m3u</code>
   - Valencia <code>https://iptv-org.github.io/iptv/subdivisions/es-v.m3u</code>
     - Alzira <code>https://iptv-org.github.io/iptv/cities/esazj.m3u</code>
     - Bocairente <code>https://iptv-org.github.io/iptv/cities/esboi.m3u</code>
+    - Elche <code>https://iptv-org.github.io/iptv/cities/esece.m3u</code>
   - Valenciana <code>https://iptv-org.github.io/iptv/subdivisions/es-vc.m3u</code>
 - 🇱🇰 Sri Lanka <code>https://iptv-org.github.io/iptv/countries/lk.m3u</code>
 - 🇸🇩 Sudan <code>https://iptv-org.github.io/iptv/countries/sd.m3u</code>
