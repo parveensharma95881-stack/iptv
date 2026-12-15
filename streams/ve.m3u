@@ -160,3 +160,5 @@ http://186.33.57.100:8000/play/a2pz/index.m3u8
 https://cdnbarinas.tvzamora.com/veplus/index.m3u8
 #EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD",Mas Network Television (720p)
 https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
+#EXTINF:-1 tvg-id="ANTV.ve@SD",ANTV (480p)
+https://cdnbarinas.tvzamora.com/antv/index.m3u8

@@ -469,3 +469,11 @@ https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="NickOnlineBobEsponja.br@HD",NickOnline Bob Esponja (720p)
 https://bob.x1co.com.br/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.br@HD",Animal Planet HD (720p)
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br@SD",TV Cultura (720p)
+https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRaTimBum.br@SD",TV Ra Tim Bum (720p)
+https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
+#EXTINF:-1 tvg-id="TooncastBrasil.br@SD",Tooncast Brasil
+https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
