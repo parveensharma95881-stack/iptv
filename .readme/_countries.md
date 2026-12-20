@@ -703,6 +703,13 @@
   - Zaporizka oblast <code>https://iptv-org.github.io/iptv/subdivisions/ua-23.m3u</code>
 - 🇦🇪 United Arab Emirates <code>https://iptv-org.github.io/iptv/countries/ae.m3u</code>
 - 🇬🇧 United Kingdom <code>https://iptv-org.github.io/iptv/countries/uk.m3u</code>
+  - East Sussex <code>https://iptv-org.github.io/iptv/subdivisions/gb-esx.m3u</code>
+    - Brighton <code>https://iptv-org.github.io/iptv/cities/gbbsh.m3u</code>
+  - England <code>https://iptv-org.github.io/iptv/subdivisions/gb-eng.m3u</code>
+  - Northern Ireland <code>https://iptv-org.github.io/iptv/subdivisions/gb-nir.m3u</code>
+  - Scotland <code>https://iptv-org.github.io/iptv/subdivisions/gb-sct.m3u</code>
+  - Sheffield <code>https://iptv-org.github.io/iptv/subdivisions/gb-shf.m3u</code>
+    - Sheffield <code>https://iptv-org.github.io/iptv/cities/gbshe.m3u</code>
   - Wales <code>https://iptv-org.github.io/iptv/subdivisions/gb-wls.m3u</code>
 - 🇺🇸 United States <code>https://iptv-org.github.io/iptv/countries/us.m3u</code>
   - Alabama <code>https://iptv-org.github.io/iptv/subdivisions/us-al.m3u</code>
