@@ -392,3 +392,11 @@ http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD",Animal Planet (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-id="CBBC.uk@HD",CBBC HD
+http://41.180.140.146:4202/bysid/6972
+#EXTINF:-1 tvg-id="MoonbugKids.uk@SD",Moonbug Kids (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Poland",Viasat Epic Drama Poland (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD",Cartoon Network MENA (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_cartoon_network_hd/index.m3u8

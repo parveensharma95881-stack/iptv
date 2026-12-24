@@ -98,11 +98,7 @@
   - Distrito Federal <code>https://iptv-org.github.io/iptv/subdivisions/br-df.m3u</code>
     - Brasília <code>https://iptv-org.github.io/iptv/cities/brbsb.m3u</code>
   - Espirito Santo <code>https://iptv-org.github.io/iptv/subdivisions/br-es.m3u</code>
-    - Cachoeiro de Itapemirim <code>https://iptv-org.github.io/iptv/cities/brcdi.m3u</code>
     - Colatina <code>https://iptv-org.github.io/iptv/cities/brctn.m3u</code>
-    - São Mateus <code>https://iptv-org.github.io/iptv/cities/brsms.m3u</code>
-  - Maranhao <code>https://iptv-org.github.io/iptv/subdivisions/br-ma.m3u</code>
-    - Caxias <code>https://iptv-org.github.io/iptv/cities/brcxs.m3u</code>
   - Mato Grosso <code>https://iptv-org.github.io/iptv/subdivisions/br-mt.m3u</code>
     - Cuiabá <code>https://iptv-org.github.io/iptv/cities/brcba.m3u</code>
     - Rondonópolis <code>https://iptv-org.github.io/iptv/cities/brroo.m3u</code>
@@ -124,7 +120,6 @@
     - Cabo Frio <code>https://iptv-org.github.io/iptv/cities/brcfo.m3u</code>
     - Maricá <code>https://iptv-org.github.io/iptv/cities/brmrc.m3u</code>
     - Nova Friburgo <code>https://iptv-org.github.io/iptv/cities/brnfu.m3u</code>
-    - Rio de Janeiro <code>https://iptv-org.github.io/iptv/cities/brrio.m3u</code>
   - Rio Grande do Norte <code>https://iptv-org.github.io/iptv/subdivisions/br-rn.m3u</code>
     - Natal <code>https://iptv-org.github.io/iptv/cities/brnat.m3u</code>
   - Rio Grande do Sul <code>https://iptv-org.github.io/iptv/subdivisions/br-rs.m3u</code>
